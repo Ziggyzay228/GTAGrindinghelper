@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GTA 5 Online – Money Map & Outfit Deck</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --gold:#ffc400;
+    --black:#111;
+    --dark:#1d1d1d;
+  }
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--black);color:#eee}
+  header{background:var(--gold);color:var(--black);padding:1.2rem;text-align:center;font-weight:800;font-size:1.4rem}
+  nav{display:flex;flex-wrap:wrap;justify-content:center;background:var(--dark);gap:1rem;padding:.7rem}
+  nav a{color:var(--gold);text-decoration:none;padding:.4rem .8rem;border:1px solid var(--gold);border-radius:4px;transition:.2s}
+  nav a:hover{background:var(--gold);color:var(--black)}
+  section{padding:1.2rem 4vw;max-width:1100px;margin:auto}
+  h2{color:var(--gold);margin-top:2rem}
+  .card{background:#222;padding:1rem;margin:.7rem 0;border-left:4px solid var(--gold)}
+  .method{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+  .method img{width:140px;height:80px;object-fit:cover;border:2px solid var(--gold)}
+  .fits{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+  .fit-card{background:#222;padding:.8rem;border-radius:6px}
+  .fit-card h4{color:var(--gold);margin:0 0 .5rem}
+  .fit-card ul{margin:0;padding-left:1.1rem}
+  .fit-card li{margin-bottom:.25rem}
+  code{background:#000;padding:2px 4px;border-radius:3px;font-size:.92em}
+  footer{text-align:center;padding:2rem 1rem;font-size:.8rem;color:#777}
+</style>
+</head>
+<body>
+
+<header>GTA 5 ONLINE – MONEY MAP & OUTFIT DECK</header>
+
+<nav>
+  <a href="#money">Money Routes</a>
+  <a href="#fits">Fits & Grips</a>
+</nav>
+
+<!-- --------------- MONEY --------------- -->
+<section id="money">
+  <h2>WHAT ARE YOU GRINDING FOR?</h2>
+
+  <div class="card">
+    <h3>🔫 KOSATKA + SPARROW → CAYO PERICO HEIST</h3>
+    <div class="method">
+      <img src="https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/global/gta-online/screenshots/cayoperico/kosatka.jpg" alt="Kosatka sub">
+      <div>
+        <p><strong>Goal:</strong> Fast solo millions (1.3 – 1.8 M per 55-70 min).</p>
+        <p><strong>Shopping list:</strong></p>
+        <ul>
+          <li>Property: <code>Kosatka submarine</code> (Base 2.2 M, Sonar 1.2 M optional).</li>
+          <li>Vehicle: <code>Sparrow</code> (hangar it inside Kosatka) – 1.8 M but halves setup time.</li>
+          <li>Clothing: <code>Rebreather</code> (any outfit menu) + <code>Scuba Suit</code> ( clothes store > Outfits > Suits > Scuba ) for drainage tunnels entry.</li>
+        </ul>
+        <p><strong>Loop:</strong> Gather intel → Drainage-tunnel entry → Primary (Pink Diamond/Tequila) + secondaries (Coke 2× > Weed) → Swim away 4 min elite.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>💎 DIAMOND CASINO HEIST – DUO GRIND</h3>
+    <div class="method">
+      <img src="https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/global/gta-online/screenshots/diamond-casino-heist/arcade.jpg" alt="Arcade">
+      <div>
+        <p><strong>Goal:</strong> 2.1 – 3.6 M total vault (duo 50-50 ≈ 1 M each) in 70-80 min.</p>
+        <ul>
+          <li>Property: <code>Master Penthouse</code> (free with Prime) OR any <code>Arcade</code> (La Mesa 1.8 M cheapest).</li>
+          <li>Approach: <code>Big Con – Gruppe Sechs</code> (easiest).</li>
+          <li>Vehicle prep: <code>Stockade</code> (armoured getaway) OR <code>Sentinel Classic</code> for stealth.</li>
+          <li>Clothing: <code>Gruppe Sechs outfit</code> (auto-equipped during approach).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🚗 VEHICLE WAREHOUSE – SOLO ACTIVE</h3>
+    <div class="method">
+      <img src="https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/global/gta-online/screenshots/finance-felony/vehiclewarehouse.jpg" alt="Vehicle warehouse">
+      <div>
+        <p><strong>Goal:</strong> 240 K/h pure profit once cycled.</p>
+        <ul>
+          <li>Property: <code>CEO Office</code> (Maze Bank West 1 M) + <code>Vehicle Warehouse</code> (La Puerta 1.5 M).</li>
+          <li>Vehicle: <code>Cargobob</code> (steal & sell without scratches) – 1.8 M Warstock.</li>
+          <li>Clothing: Whatever keeps you fast – <code>Black Ops outfit</code> (mask slot glitch) for bullet resist.</li>
+        </ul>
+        <p><strong>Loop:</strong> Source only Top Range (12/12 standard + 12/12 mid locked) → Sell Top 80 K → Cooldown do <code>Headhunter</code> (20 K) → repeat.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🐔 CLUCKIN’ BELL FARM RAID – NEW-PLAYER JUICE</h3>
+    <div class="method">
+      <img src="https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/global/gta-online/screenshots/cluckinbell.jpg" alt="Cluckin Bell truck">
+      <div>
+        <p><strong>Goal:</strong> 500 K first clear (no property needed).</p>
+        <ul>
+          <li>Go to <code>Darnell Bros warehouse</code> (Lester icon) → Start storyline.</li>
+          <li>Vehicle given: <code>Cluckin’ Bell truck</code> (no purchase).</li>
+          <li>Clothing: <code>Coverall (Black)</code> + <code>Ballistic vest</code> for RP drip.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🏢 AGENCY – SECURITY CONTRACTS + PAYPHONE HITS</h3>
+    <div class="method">
+      <img src="https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/global/gta-online/screenshots/contract/agency.jpg" alt="Agency">
+      <div>
+        <p><strong>Goal:</strong> 300-350 K/h mixed with VIP contract finales.</p>
+        <ul>
+          <li>Property: <code>Agency</code> (Rockford Hills 2.0 M).</li>
+          <li>Vehicle: <code>Buffalo STX</code> (Imani-lock) – 1.8 M.</li>
+          <li>Clothing: <code>Sharp Suit – Black</code> (Vespucci Movie) for Franklin calls.</li>
+        </ul>
+        <p><strong>Rotation:</strong> Cooldown <code>Payphone Hit</code> (85 K bonus) → <code>Security Contract – Liquidize Assets</code> (45-60 K) → unlock VIP Contract finale 1 M every 3 h.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🕺 NIGHTCLUB – PURE PASSIVE (AFK FRIENDLY)</h3>
+    <div class="method">
+      <img src="https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/global/gta-online/screenshots/after-hours/nightclub.jpg" alt="Nightclub">
+      <div>
+        <p><strong>Goal:</strong> 60 K/h stock while you sleep IRL.</p>
+        <ul>
+          <li>Property: <code>Nightclub</code> (Elysian Island 1.1 M) + 5 technicians.</li>
+          <li>Feeders: <code>Bunker</code>, <code>Coke Lock-up</code>, <code>Meth Lab</code>, <code>Cash Factory</code>, <code>Special Cargo</code>.</li>
+          <li>Vehicle: <code>Pounder Custom</code> (sell mission) upgraded.</li>
+          <li>Clothing: <code>Nightclub DJ outfit</code> (keeps popularity).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- --------------- OUTFITS --------------- -->
+<section id="fits">
+  <h2>FITS & GRIPS – CATEGORY DROPS</h2>
+
+  <div class="fits">
+
+    <div class="fit-card">
+      <h4>MILITARY / BLACK-OPS</h4>
+      <ul>
+        <li>Top: <code>Black Plate Carrier</code> (Outfits > Heist > Heavy Combat)</li>
+        <li>Pants: <code>Black Cargo</code> (Trousers > Cargos)</li>
+        <li>Boots: <code>Black Military Boots</code></li>
+        <li>Mask: <code>Black Ski Mask</code> or <code>Rebreather</code></li>
+        <li>Gloves: <code>Black Tactical Gloves</code></li>
+        <li>Parachute: <code>Black Chute Bag</code> (glitch accessory)</li>
+      </ul>
+    </div>
+
+    <div class="fit-card">
+      <h4>STREET-GANG (BALLAS PURPLE)</h4>
+      <ul>
+        <li>Hat: <code>Purple Knit Beanie</code></li>
+        <li>Top: <code>Purple T-shirt – Logo ‘Stronzo’</code></li>
+        <li>Chain: <code>Gold Cuban</code> (big links)</li>
+        <li>Pants: <code>Purple Plaid Shorts</code></li>
+        <li>Shoes: <code>Black & Purple Sneakers</code></li>
+        <li>Tattoos: <code>Ballas Canes</code> (Los Santos Tattoos)</li>
+      </ul>
+    </div>
+
+    <div class="fit-card">
+      <h4>MOTORCYCLE CLUB – PRESIDENT</h4>
+      <ul>
+        <li>Cut: <code>Black Leather Vest – The Lost</code> (MC shop)</li>
+        <li>Shirt: <code>White Tank</code></li>
+        <li>Jeans: <code>Black Ripped Skinny</code></li>
+        <li>Boots: <code>Black Harness</code></li>
+        <li>Facial: <code>Full Beard + Bandana Black</code></li>
+        <li>Gloves: <code>Fingerless Leather</code></li>
+      </ul>
+    </div>
+
+    <div class="fit-card">
+      <h4>CASINO HIGH-ROLLER</h4>
+      <ul>
+        <li>Suit: <code>Navy Tailcoat</code> (Ponsonbys)</li>
+        <li>Shirt: <code>White French Dress</code></li>
+        <li>Tie: <code>Red Satin Tie</code></li>
+        <li>Shoes: <code>Black Oxford</code></li>
+        <li>Watch: <code>Rose Gold P’s & Q’s</code></li>
+        <li>Hair: <code>Slicked Back Fade</code></li>
+      </ul>
+    </div>
+
+    <div class="fit-card">
+      <h4>URBAN TACTICAL (GHILLIE ALT)</h4>
+      <ul>
+        <li>Hoodie: <code>Green Hood – Urban</code></li>
+        <li>Vest: <code>Green Tactical Vest</code> (Ammu-Nation tops)</li>
+        <li>Pants: <code>Moss Cargo</code></li>
+        <li>Face: <code>Green Shemagh</code></li>
+        <li>Backpack: <code>Green Utility</code> (Heist prep backpack glitch)</li>
+        <li>Weapon Tint: <code>Green Camo Mk II</code></li>
+      </ul>
+    </div>
+
+    <div class="fit-card">
+      <h4>RACER / IMPORT SCENE</h4>
+      <ul>
+        <li>Top: <code>White Kanjo Racing Jacket</code> (Special tops)</li>
+        <li>Pants: <code>Black Slim Moto</code></li>
+        <li>Shoes: <code>White & Gum Sneakers</code></li>
+        <li>Helmet: <code>White Kanjo Helm</code> (Biker helmets)</li>
+        <li>Glasses: <code>Yellow Tint Aviators</code></li>
+        <li>Car Finish: <code>Classic Racer – Sponsors livery</code></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+All in-game names remain © Rockstar Games. Build by fans for fans. Refresh after each DLC to stay meta.
+</footer>
+
+</body>
+</html>
